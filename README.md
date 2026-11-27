@@ -1,6 +1,6 @@
 # Tableau de bord Power BI des infrastructures agricoles du Togo
 
-Projet personnel réalisé en auto-formation par **AGBETOHO Yawovi Godwin**, ingénieur agronome.
+Projet personnel réalisé en auto-formation par **AGBETOHO Yawovi Godwin**, ingénieur agronome / Data analyst.
 
 Ce tableau de bord recense les infrastructures agricoles du Togo par région, préfecture et canton. Il calcule un indice de dotation pour 363 cantons et repère les cantons prioritaires pour de nouvelles infrastructures.
 
