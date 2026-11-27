@@ -16,11 +16,11 @@ Ce tableau de bord recense les infrastructures agricoles du Togo par région, pr
 
 ## Captures d'écran
 
-![Vue d'ensemble](captures/01_vue_ensemble.jpg)
-![Élevage et transformation](captures/02_elevage_transformation.jpg)
-![Eau et pisciculture](captures/03_eau_pisciculture.jpg)
-![Indice de dotation](captures/04_indice_dotation.jpg)
-![Apport du secteur agricole](captures/05_apport_secteur_agricole.jpg)
+![Vue d'ensemble](01_vue_ensemble.jpg)
+![Élevage et transformation](02_elevage_transformation.jpg)
+![Eau et pisciculture](03_eau_pisciculture.jpg)
+![Indice de dotation](04_indice_dotation.jpg)
+![Apport du secteur agricole](05_apport_secteur_agricole.jpg)
 
 ## Méthode de l'indice
 
@@ -55,4 +55,4 @@ Power BI Desktop, Power Query, DAX, visuel Shape Map avec fond de carte TopoJSON
 
 - `Dashboard.pbix` : fichier Power BI (s'ouvre avec Power BI Desktop, gratuit).
 - `methodologie-indice-dotation-agricole.docx` : méthodologie détaillée.
-- `captures/` : captures d'écran des cinq pages.
+- `les 5 fichiers .jpg` : captures d'écran des cinq pages.
